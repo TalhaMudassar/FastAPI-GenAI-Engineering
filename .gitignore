@@ -1,0 +1,51 @@
+# ==========================================
+# SECRETS & API KEYS (NEVER PUSH)
+# ==========================================
+.env
+**/.env
+.env.*
+**/.env.*
+*.env
+*.key
+*.pem
+secrets.json
+!**/.env.example
+
+# ==========================================
+# PYTHON & VIRTUAL ENVIRONMENTS
+# ==========================================
+.venv/
+**/.venv/
+venv/
+**/venv/
+env/
+**/env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv/
+
+# ==========================================
+# FRONTEND / NODE (if any streaming UI exists)
+# ==========================================
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+out/
+
+# ==========================================
+# IDE, OS & TEMP FILES
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.sqlite3
+*.db

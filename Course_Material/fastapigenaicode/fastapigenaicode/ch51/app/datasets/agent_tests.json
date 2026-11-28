@@ -1,0 +1,34 @@
+[
+    {
+        "id": "test_001",
+        "input": "What is 25 * 4?",
+        "expected_tool": "calculate",
+        "expected_arguments": {
+            "expression": "25 * 4"
+        }
+    },
+    {
+        "id": "test_002",
+        "input": "Calculate 100 / 5.",
+        "expected_tool": "calculate",
+        "expected_arguments": {
+            "expression": "100 / 5"
+        }
+    },
+    {
+        "id": "test_003",
+        "input": "What is the weather in Delhi?",
+        "expected_tool": "get_weather",
+        "expected_arguments": {
+            "city": "Delhi"
+        }
+    },
+    {
+        "id": "test_004",
+        "input": "Tell me the weather in Mumbai.",
+        "expected_tool": "get_weather",
+        "expected_arguments": {
+            "city": "Mumbai"
+        }
+    }
+]

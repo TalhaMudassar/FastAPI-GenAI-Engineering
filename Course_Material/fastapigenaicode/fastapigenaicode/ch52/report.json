@@ -1,0 +1,77 @@
+{
+  "total_tests": 3,
+  "average_score": 4.89,
+  "retrieval_relevance": 5,
+  "context_recall": 5,
+  "context_precision": 4.33,
+  "answer_relevance": 5,
+  "faithfulness": 5,
+  "answer_correctness": 5,
+  "results": [
+    {
+      "test_id": "test_001",
+      "question": "What is our refund period?",
+      "retrieved_documents": [
+        {
+          "id": "refund_policy",
+          "content": "Customers can request a refund within 30 days of purchasing a product."
+        },
+        {
+          "id": "support_hours",
+          "content": "Customer support is available from 9 AM to 6 PM."
+        }
+      ],
+      "answer": "The refund period is within 30 days of purchasing a product.",
+      "retrieval_relevance": 5,
+      "context_recall": 5,
+      "context_precision": 4,
+      "answer_relevance": 5,
+      "faithfulness": 5,
+      "answer_correctness": 5,
+      "overall_score": 4.83,
+      "reason": "The retrieved documents include the relevant refund policy and an unrelated support hours document, resulting in slightly less than perfect precision. However, the critical refund information is fully present, enabling a directly relevant, accurate, and faithful answer that matches the reference."
+    },
+    {
+      "test_id": "test_002",
+      "question": "When is customer support available?",
+      "retrieved_documents": [
+        {
+          "id": "support_hours",
+          "content": "Customer support is available from 9 AM to 6 PM."
+        },
+        {
+          "id": "premium_plan",
+          "content": "Premium users receive priority customer support."
+        }
+      ],
+      "answer": "Customer support is available from 9 AM to 6 PM.",
+      "retrieval_relevance": 5,
+      "context_recall": 5,
+      "context_precision": 4,
+      "answer_relevance": 5,
+      "faithfulness": 5,
+      "answer_correctness": 5,
+      "overall_score": 4.83,
+      "reason": "The primary retrieved document perfectly matches the expected document and contains the exact information needed to answer the question. The additional retrieved document is somewhat related but not necessary, slightly lowering precision. The generated answer directly and correctly reflects the retrieved content without any unsupported claims."
+    },
+    {
+      "test_id": "test_003",
+      "question": "What do premium users receive?",
+      "retrieved_documents": [
+        {
+          "id": "premium_plan",
+          "content": "Premium users receive priority customer support."
+        }
+      ],
+      "answer": "Premium users receive priority customer support.",
+      "retrieval_relevance": 5,
+      "context_recall": 5,
+      "context_precision": 5,
+      "answer_relevance": 5,
+      "faithfulness": 5,
+      "answer_correctness": 5,
+      "overall_score": 5,
+      "reason": "The retrieved document is exactly relevant to the question and contains the needed information. The generated answer precisely matches both the retrieved content and the reference answer, making it fully correct, relevant, and faithful without extraneous details."
+    }
+  ]
+}

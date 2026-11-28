@@ -1,0 +1,10 @@
+[project]
+name = "pdfchatrag"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.138.2",
+    "openai>=2.41.1",
+    "chromadb>=1.5.9",
+    "pymupdf>=1.27.2.3",
+]

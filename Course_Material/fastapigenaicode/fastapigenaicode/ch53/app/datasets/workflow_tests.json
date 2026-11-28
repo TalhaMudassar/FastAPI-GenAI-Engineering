@@ -1,0 +1,38 @@
+[
+    {
+        "id": "test_001",
+        "input": "I want to cancel my subscription.",
+        "expected_steps": [
+            "classify",
+            "route",
+            "generate",
+            "validate"
+        ],
+        "expected_route": "billing",
+        "expected_outcome": "Provide billing or subscription cancellation assistance."
+    },
+    {
+        "id": "test_002",
+        "input": "I cannot login to my account.",
+        "expected_steps": [
+            "classify",
+            "route",
+            "generate",
+            "validate"
+        ],
+        "expected_route": "technical_support",
+        "expected_outcome": "Provide login troubleshooting assistance."
+    },
+    {
+        "id": "test_003",
+        "input": "What are your customer support hours?",
+        "expected_steps": [
+            "classify",
+            "route",
+            "generate",
+            "validate"
+        ],
+        "expected_route": "general",
+        "expected_outcome": "Provide customer support hours."
+    }
+]

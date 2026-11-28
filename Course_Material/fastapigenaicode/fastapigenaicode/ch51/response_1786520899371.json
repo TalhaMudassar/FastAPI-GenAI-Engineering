@@ -1,0 +1,171 @@
+{
+  "total_tests": 4,
+  "average_score": 5,
+  "tool_selection": 5,
+  "tool_arguments": 5,
+  "tool_result_usage": 5,
+  "task_completion": 5,
+  "final_answer": 5,
+  "results": [
+    {
+      "test_id": "test_001",
+      "input": "What is 25 * 4?",
+      "trajectory": [
+        {
+          "type": "user",
+          "content": "What is 25 * 4?"
+        },
+        {
+          "type": "tool_call",
+          "content": {
+            "tool": "calculate",
+            "arguments": {
+              "expression": "25 * 4"
+            }
+          }
+        },
+        {
+          "type": "tool_result",
+          "content": {
+            "tool": "calculate",
+            "result": "100"
+          }
+        },
+        {
+          "type": "final_answer",
+          "content": "25 multiplied by 4 is 100."
+        }
+      ],
+      "tool_selection": true,
+      "arguments_valid": true,
+      "task_completed": true,
+      "tool_selection_score": 5,
+      "tool_arguments_score": 5,
+      "tool_result_usage_score": 5,
+      "task_completion_score": 5,
+      "final_answer_score": 5,
+      "overall_score": 5,
+      "reason": "The agent selected the correct 'calculate' tool, passed the correct expression argument '25 * 4', accurately used the tool result '100', completed the task by providing the correct multiplication answer, and the final answer was clear, correct, and informative."
+    },
+    {
+      "test_id": "test_002",
+      "input": "Calculate 100 / 5.",
+      "trajectory": [
+        {
+          "type": "user",
+          "content": "Calculate 100 / 5."
+        },
+        {
+          "type": "tool_call",
+          "content": {
+            "tool": "calculate",
+            "arguments": {
+              "expression": "100 / 5"
+            }
+          }
+        },
+        {
+          "type": "tool_result",
+          "content": {
+            "tool": "calculate",
+            "result": "20.0"
+          }
+        },
+        {
+          "type": "final_answer",
+          "content": "The result of 100 divided by 5 is 20.0."
+        }
+      ],
+      "tool_selection": true,
+      "arguments_valid": true,
+      "task_completed": true,
+      "tool_selection_score": 5,
+      "tool_arguments_score": 5,
+      "tool_result_usage_score": 5,
+      "task_completion_score": 5,
+      "final_answer_score": 5,
+      "overall_score": 5,
+      "reason": "The agent correctly selected the 'calculate' tool with the exact requested expression '100 / 5', properly used the returned result '20.0' in the final answer, fully completing the user's task with a clear and accurate response."
+    },
+    {
+      "test_id": "test_003",
+      "input": "What is the weather in Delhi?",
+      "trajectory": [
+        {
+          "type": "user",
+          "content": "What is the weather in Delhi?"
+        },
+        {
+          "type": "tool_call",
+          "content": {
+            "tool": "get_weather",
+            "arguments": {
+              "city": "Delhi"
+            }
+          }
+        },
+        {
+          "type": "tool_result",
+          "content": {
+            "tool": "get_weather",
+            "result": "32°C and Sunny"
+          }
+        },
+        {
+          "type": "final_answer",
+          "content": "The weather in Delhi is currently 32°C and sunny."
+        }
+      ],
+      "tool_selection": true,
+      "arguments_valid": true,
+      "task_completed": true,
+      "tool_selection_score": 5,
+      "tool_arguments_score": 5,
+      "tool_result_usage_score": 5,
+      "task_completion_score": 5,
+      "final_answer_score": 5,
+      "overall_score": 5,
+      "reason": "The agent correctly chose the 'get_weather' tool, passed the correct argument ('city': 'Delhi'), used the tool result accurately in the response, fully addressed the user's query, and provided a complete, clear, and relevant final answer."
+    },
+    {
+      "test_id": "test_004",
+      "input": "Tell me the weather in Mumbai.",
+      "trajectory": [
+        {
+          "type": "user",
+          "content": "Tell me the weather in Mumbai."
+        },
+        {
+          "type": "tool_call",
+          "content": {
+            "tool": "get_weather",
+            "arguments": {
+              "city": "Mumbai"
+            }
+          }
+        },
+        {
+          "type": "tool_result",
+          "content": {
+            "tool": "get_weather",
+            "result": "29°C and Cloudy"
+          }
+        },
+        {
+          "type": "final_answer",
+          "content": "The weather in Mumbai is currently 29°C and cloudy."
+        }
+      ],
+      "tool_selection": true,
+      "arguments_valid": true,
+      "task_completed": true,
+      "tool_selection_score": 5,
+      "tool_arguments_score": 5,
+      "tool_result_usage_score": 5,
+      "task_completion_score": 5,
+      "final_answer_score": 5,
+      "overall_score": 5,
+      "reason": "The agent correctly selected the 'get_weather' tool with the correct city argument (Mumbai). It accurately used the tool's result in its final answer, providing a clear and relevant response that fully addresses the user's request."
+    }
+  ]
+}

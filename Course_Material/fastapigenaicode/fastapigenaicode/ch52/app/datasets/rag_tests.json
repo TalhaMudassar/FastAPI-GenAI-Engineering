@@ -1,0 +1,26 @@
+[
+    {
+        "id": "test_001",
+        "question": "What is our refund period?",
+        "expected_documents": [
+            "refund_policy"
+        ],
+        "reference_answer": "Customers can request a refund within 30 days."
+    },
+    {
+        "id": "test_002",
+        "question": "When is customer support available?",
+        "expected_documents": [
+            "support_hours"
+        ],
+        "reference_answer": "Customer support is available from 9 AM to 6 PM."
+    },
+    {
+        "id": "test_003",
+        "question": "What do premium users receive?",
+        "expected_documents": [
+            "premium_plan"
+        ],
+        "reference_answer": "Premium users receive priority customer support."
+    }
+]

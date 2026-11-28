@@ -1,0 +1,108 @@
+{
+  "total_tests": 3,
+  "average_score": 5,
+  "step_execution": 5,
+  "step_order": 5,
+  "routing": 5,
+  "data_flow": 5,
+  "intermediate_outputs": 5,
+  "final_outcome": 5,
+  "results": [
+    {
+      "test_id": "test_001",
+      "input": "I want to cancel my subscription.",
+      "steps": [
+        {
+          "name": "classify",
+          "output": "billing"
+        },
+        {
+          "name": "route",
+          "output": "billing"
+        },
+        {
+          "name": "generate",
+          "output": "Thank you for reaching out. To assist you with canceling your subscription, please provide your account details or the email associated with your subscription. If you prefer, I can guide you through the cancellation process directly."
+        },
+        {
+          "name": "validate",
+          "output": "passed"
+        }
+      ],
+      "route": "billing",
+      "final_answer": "Thank you for reaching out. To assist you with canceling your subscription, please provide your account details or the email associated with your subscription. If you prefer, I can guide you through the cancellation process directly.",
+      "step_execution": 5,
+      "step_order": 5,
+      "routing": 5,
+      "data_flow": 5,
+      "intermediate_outputs": 5,
+      "final_outcome": 5,
+      "overall_score": 5,
+      "reason": "All expected steps (classify, route, generate, validate) were executed in the correct order. The routing to billing was correctly identified. Data flowed properly between steps, with appropriate and useful intermediate outputs. The final response aligns well with the expected outcome, providing clear guidance for subscription cancellation assistance."
+    },
+    {
+      "test_id": "test_002",
+      "input": "I cannot login to my account.",
+      "steps": [
+        {
+          "name": "classify",
+          "output": "technical"
+        },
+        {
+          "name": "route",
+          "output": "technical_support"
+        },
+        {
+          "name": "generate",
+          "output": "I'm sorry to hear you're having trouble logging in. Please try the following steps:\n\n1. Make sure you are entering the correct username and password.\n2. Check if your Caps Lock is on, as passwords are case-sensitive.\n3. Use the \"Forgot Password\" option to reset your password if needed.\n4. Clear your browser cache and cookies or try a different browser.\n5. Ensure your internet connection is stable.\n\nIf the issue persists, please provide any error messages you see, and I'll be happy to assist further."
+        },
+        {
+          "name": "validate",
+          "output": "passed"
+        }
+      ],
+      "route": "technical_support",
+      "final_answer": "I'm sorry to hear you're having trouble logging in. Please try the following steps:\n\n1. Make sure you are entering the correct username and password.\n2. Check if your Caps Lock is on, as passwords are case-sensitive.\n3. Use the \"Forgot Password\" option to reset your password if needed.\n4. Clear your browser cache and cookies or try a different browser.\n5. Ensure your internet connection is stable.\n\nIf the issue persists, please provide any error messages you see, and I'll be happy to assist further.",
+      "step_execution": 5,
+      "step_order": 5,
+      "routing": 5,
+      "data_flow": 5,
+      "intermediate_outputs": 5,
+      "final_outcome": 5,
+      "overall_score": 5,
+      "reason": "All four required steps ('classify', 'route', 'generate', 'validate') were executed in the correct order. The routing to 'technical_support' matched the expected route. Information flowed properly throughout the steps. Intermediate outputs were clear and relevant, particularly the generated troubleshooting guidance. The final outcome effectively provided detailed login assistance as expected, fulfilling the user's needs comprehensively."
+    },
+    {
+      "test_id": "test_003",
+      "input": "What are your customer support hours?",
+      "steps": [
+        {
+          "name": "classify",
+          "output": "general"
+        },
+        {
+          "name": "route",
+          "output": "general"
+        },
+        {
+          "name": "generate",
+          "output": "Our customer support hours are Monday to Friday, 9:00 AM to 6:00 PM (local time). If you need assistance outside these hours, feel free to leave a message, and we'll get back to you as soon as possible."
+        },
+        {
+          "name": "validate",
+          "output": "passed"
+        }
+      ],
+      "route": "general",
+      "final_answer": "Our customer support hours are Monday to Friday, 9:00 AM to 6:00 PM (local time). If you need assistance outside these hours, feel free to leave a message, and we'll get back to you as soon as possible.",
+      "step_execution": 5,
+      "step_order": 5,
+      "routing": 5,
+      "data_flow": 5,
+      "intermediate_outputs": 5,
+      "final_outcome": 5,
+      "overall_score": 5,
+      "reason": "All steps (classify, route, generate, validate) were executed correctly and in the right order. The chosen route was appropriate for the query. Information was passed seamlessly between steps, with clear and relevant intermediate outputs. The final answer fully met the expected outcome by providing detailed customer support hours and additional helpful instructions. Overall, the workflow was executed excellently."
+    }
+  ]
+}

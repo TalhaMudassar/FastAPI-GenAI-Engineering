@@ -1,0 +1,42 @@
+BOOKS = [
+    {
+        "id": 1,
+        "title": "Learning Python",
+        "author": "Mark Lutz",
+        "category": "Programming",
+        "published_year": 2013,
+        "available": True,
+    },
+    {
+        "id": 2,
+        "title": "FastAPI in Action",
+        "author": "John Doe",
+        "category": "Web Development",
+        "published_year": 2022,
+        "available": True,
+    },
+    {
+        "id": 3,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "category": "Software Engineering",
+        "published_year": 2008,
+        "available": False,
+    },
+    {
+        "id": 4,
+        "title": "Designing Data Intensive Applications",
+        "author": "Martin Kleppmann",
+        "category": "System Design",
+        "published_year": 2017,
+        "available": True,
+    },
+    {
+        "id": 5,
+        "title": "The Pragmatic Programmer",
+        "author": "Andrew Hunt",
+        "category": "Programming",
+        "published_year": 1999,
+        "available": True,
+    },
+]
